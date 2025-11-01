@@ -1,0 +1,11 @@
+# PDF files
+/*.pdf
+
+# TLA+ Toolbox generated files
+/*.toolbox/*.aux
+/*.toolbox/*.log
+/*.toolbox/*.pdf
+/*.toolbox/*.tex
+/*.toolbox/Model_*/*
+/*.toolbox/*_SnapShot_*.launch
+/*.toolbox/*_SnapShot_*/*
