@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.lamport.tla.toolbox.tool.tlc.modelCheck">
+    <stringAttribute key="TLCCmdLineParameters" value=""/>
+    <stringAttribute key="alias" value=""/>
+    <intAttribute key="collectCoverage" value="1"/>
+    <stringAttribute key="configurationName" value="Model_42"/>
+    <booleanAttribute key="deferLiveness" value="false"/>
+    <intAttribute key="dfidDepth" value="1000"/>
+    <booleanAttribute key="dfidMode" value="false"/>
+    <intAttribute key="distributedFPSetCount" value="0"/>
+    <stringAttribute key="distributedNetworkInterface" value="172.20.10.8"/>
+    <intAttribute key="distributedNodesCount" value="1"/>
+    <stringAttribute key="distributedTLC" value="off"/>
+    <stringAttribute key="distributedTLCVMArgs" value=""/>
+    <intAttribute key="fpBits" value="1"/>
+    <intAttribute key="fpIndex" value="24"/>
+    <booleanAttribute key="fpIndexRandom" value="true"/>
+    <intAttribute key="maxHeapSize" value="50"/>
+    <intAttribute key="maxSetSize" value="1000000"/>
+    <booleanAttribute key="mcMode" value="true"/>
+    <stringAttribute key="modelBehaviorInit" value="Init"/>
+    <stringAttribute key="modelBehaviorNext" value="Next"/>
+    <stringAttribute key="modelBehaviorSpec" value=""/>
+    <intAttribute key="modelBehaviorSpecType" value="2"/>
+    <stringAttribute key="modelBehaviorVars" value="Committed, Cluster, Transition, FullWriteFlag, Issued, Messages"/>
+    <stringAttribute key="modelComments" value=""/>
+    <booleanAttribute key="modelCorrectnessCheckDeadlock" value="false"/>
+    <listAttribute key="modelCorrectnessInvariants">
+        <listEntry value="1TypeOK"/>
+        <listEntry value="1TestOK"/>
+    </listAttribute>
+    <listAttribute key="modelCorrectnessProperties"/>
+    <intAttribute key="modelEditorOpenTabs" value="12"/>
+    <stringAttribute key="modelExpressionEval" value=""/>
+    <listAttribute key="modelParameterConstants">
+        <listEntry value="Roster;;{A, B, C, D};1;0"/>
+        <listEntry value="PickReplicas;;{A, B} :&gt; {A, B} @@&#10;{A, C} :&gt; {A, C} @@&#10;{A, D} :&gt; {A, D} @@&#10;{B, C} :&gt; {B, C} @@&#10;{B, D} :&gt; {B, D} @@&#10;{C, D} :&gt; {C, D} @@&#10;{A, B, C} :&gt; {A, B} @@&#10;{A, B, D} :&gt; {A, B} @@&#10;{A, C, D} :&gt; {A, C} @@&#10;{B, C, D} :&gt; {B, C} @@&#10;{A, B, C, D} :&gt; {A, B};0;0"/>
+        <listEntry value="Numbers;;0..5;0;0"/>
+        <listEntry value="Writes;;2;0;0"/>
+        <listEntry value="Exchanges;;2;0;0"/>
+        <listEntry value="SimpleMajority;;{{A, B, C}, {A, B, D}, {A, C, D}, {B, C, D}, {A, B, C, D}};0;0"/>
+        <listEntry value="AllRosterReplicas;;{{A, B}};0;0"/>
+        <listEntry value="HalfRoster;;{{A, B}, {A, C}, {A, D}};0;0"/>
+        <listEntry value="SuperMajority;;{{A, B, C}, {A, B, D}, {A, C, D}, {B, C, D}, {A, B, C, D}};0;0"/>
+        <listEntry value="PickDefault;;{A, B} :&gt; A @@&#10;{A, C} :&gt; A @@&#10;{A, D} :&gt; A @@&#10;{B, C} :&gt; B @@&#10;{B, D} :&gt; B @@&#10;{C, D} :&gt; C;0;0"/>
+    </listAttribute>
+    <intAttribute key="modelVersion" value="20191005"/>
+    <intAttribute key="numberOfWorkers" value="6"/>
+    <stringAttribute key="postCondition" value=""/>
+    <booleanAttribute key="recover" value="false"/>
+    <stringAttribute key="result.mail.address" value=""/>
+    <intAttribute key="simuAril" value="-1"/>
+    <intAttribute key="simuDepth" value="1000"/>
+    <stringAttribute key="simuNumTraces" value="10000"/>
+    <intAttribute key="simuSeed" value="-1"/>
+    <stringAttribute key="specName" value="LARK"/>
+    <stringAttribute key="tlcResourcesProfile" value="local custom"/>
+    <listAttribute key="traceExploreExpressions"/>
+    <stringAttribute key="view" value="&lt;&lt;Cluster, Messages, Issued, Committed&gt;&gt;"/>
+    <booleanAttribute key="visualizeStateGraph" value="false"/>
+</launchConfiguration>
